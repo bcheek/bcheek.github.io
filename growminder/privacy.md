@@ -1,4 +1,5 @@
 ---
+theme: growminder
 title: GrowMinder Privacy Policy
 ---
 

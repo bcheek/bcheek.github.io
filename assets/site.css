@@ -1,0 +1,39 @@
+/* Neutral defaults; a page's `theme` class (e.g. .growminder) swaps the palette. */
+:root {
+  --bg: #fafafa; --surface: #fff; --text: #1f2328; --muted: #59636e;
+  --link: #0969da; --border: #d1d9e0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117; --surface: #161b22; --text: #e6edf3; --muted: #9198a1;
+    --link: #4493f8; --border: #30363d;
+  }
+}
+.growminder {
+  --bg: #F5F1E8; --surface: #FFFFFF; --text: #29322B; --muted: #646E66;
+  --link: #2F6B45; --border: #C8DBC1; --accent: #C2643C;
+}
+@media (prefers-color-scheme: dark) {
+  .growminder {
+    --bg: #141815; --surface: #1E2420; --text: #E4E1D8; --muted: #A3ADA6;
+    --link: #9CCFA9; --border: #335140; --accent: #D9774F;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+.growminder h1, .growminder h2 { font-family: Georgia, "Times New Roman", serif; }
+a { color: var(--link); }
+em { color: var(--muted); }
+ul.cards { list-style: none; padding: 0; display: grid; gap: 12px; }
+ul.cards li {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 14px; padding: 16px 18px;
+}
+ul.cards a { font-weight: 600; text-decoration: none; }
+ul.cards span { display: block; color: var(--muted); font-size: 0.95rem; }
