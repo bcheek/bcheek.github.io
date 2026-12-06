@@ -5,7 +5,7 @@ title: GrowMinder Support
 
 # GrowMinder Support
 
-Need help with GrowMinder, found a bug, or have an idea? Tap **Send feedback** in GrowMinder's Settings. It opens an email to the developer with your app version filled in.
+Need help with GrowMinder, found a bug, or have an idea? Email **[growminder.support@gmail.com](mailto:growminder.support@gmail.com)**, or tap **Send feedback** in GrowMinder's Settings, which opens an email with your app version filled in.
 
 ## Common questions
 

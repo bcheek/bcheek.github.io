@@ -34,7 +34,7 @@ If you make a backup, GrowMinder writes a file and hands it to your phone's shar
 
 ## Feedback and support email
 
-If you send feedback from the app, the message is sent from your own email app. The developer receives your email address and whatever you write, and uses them only to reply to you. They are not shared or sold.
+If you send feedback from the app or email support, the message is sent from your own email app. The developer receives your email address and whatever you write, and uses them only to reply to you. They are not shared or sold.
 
 ## Images from the internet
 
@@ -50,4 +50,4 @@ If this policy changes, the new version will be posted on this page with a new d
 
 ## Contact
 
-Questions about privacy: tap **Send feedback** in GrowMinder's Settings, or see the [support page](support).
+Questions about privacy: [growminder.support@gmail.com](mailto:growminder.support@gmail.com)
