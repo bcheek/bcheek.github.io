@@ -22,4 +22,4 @@ No. Everything stays on your phone unless you make a backup and put it somewhere
 Check that notifications are allowed for GrowMinder in your phone's Settings, and that reminders are turned on in GrowMinder's Settings.
 
 **How do I cancel a subscription?**
-Subscriptions are managed by Apple or Google: on iPhone, Settings → your name → Subscriptions; on Android, Google Play → Payments & subscriptions → Subscriptions.
+Subscriptions are managed by Apple or Google: on iPhone, Settings → Apple Account → Subscriptions; on Android, Google Play → Payments & subscriptions → Subscriptions.

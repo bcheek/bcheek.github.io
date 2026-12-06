@@ -30,11 +30,11 @@ GrowMinder Pro is sold through the App Store or Google Play. Apple or Google han
 
 ## Backups
 
-If you make a backup, GrowMinder writes a file and hands it to your phone's share or files sheet. Where that file goes (Files, iCloud Drive, Google Drive, email and so on) is your choice, and that service's own privacy policy applies to it.
+If you make a backup, GrowMinder writes a file and opens your phone's save-to-files screen. Where that file goes (Files, iCloud Drive, Google Drive and so on) is your choice, and that service's own privacy policy applies to it.
 
 ## Feedback and support email
 
-If you send feedback from the app or email support, the message is sent from your own email app. The developer receives your email address and whatever you write. If you send an error report from the app, the email also includes the error details and your app and system version, which you can see and edit before sending. All of this is used only to answer you and fix problems. They are not shared or sold.
+If you send feedback from the app or email support, the message is sent from your own email app. The developer receives your email address and whatever you write. If you send an error report from the app, the email also includes the error details, the time it happened, and your app and system version, which you can see and edit before sending. All of this is used only to answer you and fix problems. They are not shared or sold.
 
 ## Images from the internet
 
