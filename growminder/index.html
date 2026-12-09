@@ -1,0 +1,161 @@
+---
+layout: growminder
+title: GrowMinder – Garden planner for iPhone and Android
+nav: home
+description: Know exactly when to plant, from your ZIP. GrowMinder plans your seed starting, beds, tasks and harvests. Works offline, no account, and your data stays on your phone.
+---
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <img class="hero-icon" src="{{ '/assets/growminder/icon.png' | relative_url }}" alt="GrowMinder app icon" width="120" height="120">
+    <div>
+      <p class="eyebrow">Garden planner for iPhone and Android</p>
+      <h1>Know exactly when to plant, from your ZIP.</h1>
+      <p class="lede">GrowMinder turns your ZIP code into spring and fall frost dates from NOAA climate records, then builds your planting schedule around them, and keeps your beds, seeds, tasks and harvests in one place.</p>
+      <ul class="chips" aria-label="Our promise">
+        <li>Works offline</li>
+        <li>No account</li>
+        <li>Your data stays on your phone</li>
+      </ul>
+      <p class="availability">Coming soon to the App Store and Google Play.</p>
+    </div>
+  </div>
+</section>
+
+<section id="schedule">
+  <div class="wrap">
+    <p class="eyebrow">Try it</p>
+    <h2>When should I start my seeds?</h2>
+    <p class="lede">Pick a last frost date and a few crops. GrowMinder works this out for every crop in your plan, from the frost date it finds for your ZIP code.</p>
+
+    <div class="planner card" hidden>
+      <div class="planner-controls">
+        <div>
+          <label for="frost-date">Last spring frost</label>
+          <input type="date" id="frost-date" value="2026-05-03">
+        </div>
+        <fieldset class="crop-picks">
+          <legend>Crops</legend>
+          <label><input type="checkbox" value="Tomatoes" checked> Tomatoes</label>
+          <label><input type="checkbox" value="Peppers" checked> Peppers</label>
+          <label><input type="checkbox" value="Basil"> Basil</label>
+          <label><input type="checkbox" value="Lettuce" checked> Lettuce</label>
+          <label><input type="checkbox" value="Broccoli"> Broccoli</label>
+          <label><input type="checkbox" value="Kale"> Kale</label>
+          <label><input type="checkbox" value="Onions"> Onions</label>
+          <label><input type="checkbox" value="Peas" checked> Peas</label>
+          <label><input type="checkbox" value="Carrots"> Carrots</label>
+          <label><input type="checkbox" value="Beans" checked> Beans</label>
+          <label><input type="checkbox" value="Cucumber"> Cucumber</label>
+        </fieldset>
+      </div>
+      <ul class="legend">
+        <li><span class="sw-indoors"></span>Start indoors</li>
+        <li><span class="sw-transplant"></span>Transplant</li>
+        <li><span class="sw-sow"></span>Direct sow</li>
+      </ul>
+      <div class="timeline"></div>
+      <div class="tl-axis" aria-hidden="true"><div></div><div class="tl-scale"></div></div>
+      <p class="planner-note">Spring windows without frost protection. In the app you can also plan under cover, add fall plantings and successions, and the dates become tasks with reminders.</p>
+    </div>
+    <div class="planner-fallback card">
+      <p>With a last frost on May 3, GrowMinder schedules tomatoes to start indoors Mar 15 – 22 and transplant May 24 – 31, lettuce to start indoors Mar 8 – 15 and transplant Apr 5 – 12, and beans to sow outdoors May 10 – 24.</p>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <p class="eyebrow">Everything for the season</p>
+    <h2>One app from seed to harvest</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="icon" aria-hidden="true">📅</div>
+        <h3>Plan the season</h3>
+        <ul>
+          <li>Spring and fall frost dates from NOAA 1991–2020 normals, or type your own</li>
+          <li>Start-indoors, transplant and direct-sow dates for each crop</li>
+          <li>Fall plantings and succession sowings added to your tasks</li>
+          <li>Next season's tasks ready on their own after the fall frost</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">🌱</div>
+        <h3>Beds and seed trays</h3>
+        <ul>
+          <li>Square-foot grids, rows, or round containers like pots and grow bags</li>
+          <li>Square-foot spacing filled in for known crops</li>
+          <li>Seed trays with custom rows, columns and blocks</li>
+          <li>Count what sprouted and see germination rates per tray</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">🫘</div>
+        <h3>Seeds</h3>
+        <ul>
+          <li>Seed inventory with packet photos, grouped by crop</li>
+          <li>Notes on the varieties you loved, liked or didn't</li>
+          <li>Seed Needs <span class="tag">Pro</span>: what's left to sow against the packets you have, before you buy</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">✅</div>
+        <h3>Tasks and reminders</h3>
+        <ul>
+          <li>Due, upcoming and overdue tasks; snooze to tomorrow</li>
+          <li>A morning reminder with the day's garden tasks</li>
+          <li>A heads-up to harden seedlings off a week before transplanting</li>
+          <li>Plant something and the matching task completes itself</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">🧺</div>
+        <h3>Harvests and earnings</h3>
+        <ul>
+          <li>Log harvests quickly and see this season's totals per crop</li>
+          <li>Record sales and expenses and see the year's income, costs and net</li>
+          <li>Season Review: how each season went, crop by crop</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">📓</div>
+        <h3>Journal and eggs</h3>
+        <ul>
+          <li>Journal with photos, linked to beds, trays or seed packets</li>
+          <li>Optional egg collection tracker for the homestead</li>
+          <li>Light and dark appearance, or follow your phone</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pro">
+  <div class="wrap narrow">
+    <p class="eyebrow">Free and Pro</p>
+    <h2>A real garden on the free tier</h2>
+    <p>GrowMinder is free for up to 2 garden beds and 4 seed trays. GrowMinder Pro is optional: an annual subscription with a 7-day free trial, or a one-time lifetime purchase. Features that are free today stay free.</p>
+    <table class="compare">
+      <thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Garden beds</th><td>2</td><td>Unlimited</td></tr>
+        <tr><th scope="row">Seed trays</th><td>4</td><td>Unlimited</td></tr>
+        <tr><th scope="row">Planting schedule, tasks and reminders</th><td><span aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+        <tr><th scope="row">Harvest log and Season Review</th><td><span aria-hidden="true">✓</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+        <tr><th scope="row">Seed Needs</th><td><span aria-hidden="true">–</span><span class="sr-only">Not included</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+        <tr><th scope="row">Compare a season with the one before</th><td><span aria-hidden="true">–</span><span class="sr-only">Not included</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+        <tr><th scope="row">Earnings for past seasons</th><td><span aria-hidden="true">–</span><span class="sr-only">Not included</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+        <tr><th scope="row">CSV export</th><td><span aria-hidden="true">–</span><span class="sr-only">Not included</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Included</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="data">
+  <div class="wrap narrow">
+    <p class="eyebrow">Built for the garden, not the cloud</p>
+    <h2>Your garden stays yours</h2>
+    <p>Everything runs on your phone, including the frost-date lookup, so it works where the signal is worst. There's no account to make and nothing to sign in to. Back up to a file in Files, iCloud Drive or Google Drive whenever you like, photos included. GrowMinder collects no data: <a href="privacy">read the privacy policy</a>.</p>
+    <p>Questions? <a href="support">Visit support</a> or email <a href="mailto:growminder.support@gmail.com">growminder.support@gmail.com</a>.</p>
+  </div>
+</section>
